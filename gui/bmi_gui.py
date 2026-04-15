@@ -632,7 +632,7 @@ class BMIApp(ctk.CTk):
                                     segmented_button_fg_color=BG_PANEL,
                                     segmented_button_selected_color=CYAN,
                                     segmented_button_selected_hover_color="#4090e0",
-                                    segmented_button_unselected_color="transparent",
+                                    segmented_button_unselected_color=BG_PANEL,
                                     segmented_button_unselected_hover_color=BORDER,
                                     text_color=TEXT_PRI,
                                     text_color_disabled=TEXT_MUTED)
