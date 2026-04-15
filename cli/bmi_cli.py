@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 BMI Calculator - Command Line Interface
 Beginner Tier
 """
+import sys
+import os
+
+# Enable ANSI colors on Windows
+if sys.platform == "win32":
+    os.system("")
 
 # ── Color helpers ────────────────────────────────────────────────────────────
 RESET  = "\033[0m"
